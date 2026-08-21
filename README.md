@@ -124,3 +124,4 @@ cargo test --release
 PRs and issues welcome. If you extend the Bitcoin glue (soldering or VSSS/adaptor flows), cite the corresponding doc (`docs/gsv_soldering.md` or `docs/gsv_vsss.md`) so reviewers can track protocol alignment. 
 
 See `LICENCE` for licensing.
+ 
